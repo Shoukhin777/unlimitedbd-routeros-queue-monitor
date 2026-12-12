@@ -1,0 +1,18 @@
+# UnlimitedBD RouterOS Queue Monitor
+
+> Read Queue Tree counters, normalize RouterOS numeric strings and compute per-queue rates and drop deltas across two observations.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Timestamped queue snapshots; optional trusted RouterOS HTTPS root and read-only environment credentials.
+
+Outputs: Per-queue byte, packet and drop rates with explicit reset and missing-counter states.
+
+Limits: Does not modify queues or shaping. Live API schema and stat availability depend on RouterOS version. No actual router calls during tests. Queue names may reveal local configuration; keep output private.

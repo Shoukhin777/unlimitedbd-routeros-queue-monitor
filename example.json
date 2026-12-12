@@ -1,0 +1,24 @@
+{
+  "before": {
+    "at_ms": 1000,
+    "queues": [
+      {
+        "name": "demo",
+        "bytes": "100",
+        "packets": "5",
+        "dropped": "1"
+      }
+    ]
+  },
+  "after": {
+    "at_ms": 2000,
+    "queues": [
+      {
+        "name": "demo",
+        "bytes": "1100",
+        "packets": "15",
+        "dropped": "2"
+      }
+    ]
+  }
+}
